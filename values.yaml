@@ -1,10 +1,10 @@
 deployments:
   - name: nginx-deployment-1
-    replicas: 4
+    replicas: 2
   - name: nginx-deployment-2
-    replicas: 5
+    replicas: 2
   - name: nginx-deployment-3
-    replicas: 6
+    replicas: 2
 
 service:
   name: nginx-service
