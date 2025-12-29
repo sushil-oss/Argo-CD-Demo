@@ -1,0 +1,15 @@
+deployments:
+  - name: nginx-deployment-1
+    replicas: 2
+  - name: nginx-deployment-2
+    replicas: 1
+  - name: nginx-deployment-3
+    replicas: 3
+
+service:
+  name: nginx-service
+  port: 80
+  targetPort: 80
+
+namespace: argo-cd-namespace
+  
